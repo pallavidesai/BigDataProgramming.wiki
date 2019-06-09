@@ -9,9 +9,14 @@
 
 ## Approach 
 
+* Create the project
+* Add the JAR files to it using below steps 
+* Create new java project  and Add external libraries in  usr> lib> hadoop>
+* Add external libraries in usr>lib>hadoop>client
+
 ### Problem 1 : Word Count 
 
-Purpose here is to count the frequency of words in the given input with MapReduce algorithm.
+* Purpose here is to count the frequency of words in the given input with MapReduce algorithm.
 
 ## Code 
 
