@@ -23,13 +23,17 @@
 
 ## Approach
 
-### Created Jar file 
+### Map and reduce code which is explained later is exported as Jar file 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/JarFile.JPG)
 
-### Executing Jar files 
+### This jar file is uploaded to Haddop and then is executed in Hadoop as shown below 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/ExceutingJarInHadoop.JPG)
+
+### After execution new output file is created in Hadoop which is shown below 
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/output.JPG)
 
 ## Input / Output
 
@@ -42,8 +46,6 @@
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/input2.JPG)
 
 ## Output of Multiplication 
-
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/output.JPG)
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/output_Multiplication.JPG)
 
