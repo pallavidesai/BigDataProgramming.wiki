@@ -1,6 +1,14 @@
 # Big Data Programming  ICP 3
 ## Submitted by : Pallavi Desai
 
+## Contents
+
+1. Objective 
+2. Introduction
+3. Steps followed
+4. Input / Output
+5. Map and Reduce approach
+
 ## Objective 
 
 * Create a Map-Reduce Program to perform the task of matrix multiplication
@@ -13,7 +21,7 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/Question.JPG)
 
-## Steps 
+## Approach
 
 ### Created Jar file 
 
@@ -39,17 +47,27 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/output_Multiplication.JPG)
 
-## Approach 
+## Map and Reduce Code 
 
 ## Map
+
+* The whole program of matrix multiplication is divided into map and reduce phase.
+* In map phase we will take 2 matrices that need to be multiplied.
+* Figure out which variable needs to be multiplied with what in number according to that row column formula of matrix multiplication.
+* Keep these numbers ready and pass it to the reduce phase 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/Map.JPG)
 
 ## Reduce
 
+* Reduce will take in the list of numbers that need to be multiplied and added to get the result of i * k matrix.
+* Reduce phase will do the computation and result will be the matrix multiplication result 
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/Reduce.JPG)
 
 ## Main
+
+This main method will call the mp and reduce phase function calls as shown below 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP3/Screenshots/CallMain.JPG)
 
