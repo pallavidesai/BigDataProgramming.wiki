@@ -5,7 +5,9 @@
 
 1. Objective 
 2. Introduction
-3. Query Execution
+3. Query 
+4. Execution of Queries
+5. Result of Queries
 
 ## Objective 
 
