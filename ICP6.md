@@ -13,6 +13,28 @@
 
 ## Approach 
 
+## Executing 5 queries on the Book dataset
+
+### Query 1 
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery1.JPG)
+
+### Query 2
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery2.JPG)
+
+### Query 3
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery3.JPG)
+
+### Query 4
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery4.JPG)
+
+### Query 5
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery5.JPG)
+
 ## Execute any 5 queries on the Film dataset
 
 ### Step 1 :
@@ -47,27 +69,7 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/bQuery5.JPG)
 
-## Execute any 5 queries on the Book dataset
 
-### Query 1 
-
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery1.JPG)
-
-### Query 2
-
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery2.JPG)
-
-### Query 3
-
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery3.JPG)
-
-### Query 4
-
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery4.JPG)
-
-### Query 5
-
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/fQuery5.JPG)
 
 
 
