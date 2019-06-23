@@ -13,7 +13,7 @@
 ### Step 1 : Create database
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/CreateDatabase.JPG)
-
+   
 ## Step 2: Create table and populate it
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/CreatingTable.JPG)
@@ -44,9 +44,13 @@ Step 3 :  Use Sqoop to export to Relational Databases
 
 ### Query 1 : Pattern Identifier 
 
+This is the query that recognizes pattern 
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/Query1.JPG)
 
 ### Query 2 : Word Count 
+
+I am writing a user-defined function 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/Query2.JPG)
 
