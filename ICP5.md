@@ -28,25 +28,31 @@ Query : sqoop import --connect jdbc:mysql://localhost/db1 --username root --pass
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/export.JPG)
 
-## Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
+## Create Hive Tables through HQL Script, Use Sqoop to import and export tables to Relational Databases
+
+Step 1 : Create Hive Tables through HQL Script
+
+Step 2 :  Use Sqoop to import from Relational Databases
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/hiveImport.JPG)
+
+Step 3 :  Use Sqoop to export to Relational Databases
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/hiveExport.JPG)
 
 ## Perform three queries from databases
 
-### Query 1
+### Query 1 : Pattern Identifier 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/Query1.JPG)
 
-### Query 2
+### Query 2 : Word Count 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/Query2.JPG)
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/Query2_SQL.JPG)
 
-### Query 3
+### Query 3 : Analysis 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP5/Query3.JPG)
 
