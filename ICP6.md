@@ -69,6 +69,15 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP6/bQuery5.JPG)
 
+## Solr Query Execution
+
+### Query 1 
+### Query 1 
+### Query 1 
+### Query 1 
+### Query 1 
+### Query 1 
+
 
 
 
