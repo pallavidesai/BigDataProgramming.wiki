@@ -16,7 +16,25 @@
 * Execute "cassandra.bat -f" under cassandra /bin folder
 * Execute "cqlsh" and start executing the commands 
 
+## Dataset Used
+
+### Employee Dataset 
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/emp.JPG)
+
+### Department Dataset 
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/dep.JPG)
+
 ### Approach 
+
+### Creation of table
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/create.JPG)
+
+### Loading the data
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/Copy.JPG)
 
 ### List the empno,ename,jobtitle,and hiredate of employee from the employee table.
 
@@ -35,6 +53,10 @@
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/query4.JPG)
 
 ### List the department name & deptno for departments having deptno.>=20
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/query5.JPG)
+
+### Display employees’ names, salary and manager values of those employees whose salary is 500 from EMP table using SELECT ### statement.
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/query6.JPG)
 
