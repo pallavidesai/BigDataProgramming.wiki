@@ -36,6 +36,10 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/Copy.JPG)
 
+### Contents of table 
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/query0.JPG)
+
 ### List the empno,ename,jobtitle,and hiredate of employee from the employee table.
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/ICP7/query1.JPG)
