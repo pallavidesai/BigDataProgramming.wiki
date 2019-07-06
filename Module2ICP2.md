@@ -7,8 +7,10 @@
 
 ## Introduction 
 
-
-
+* Sorting is implemented in map-reduce framework 
+* Sorting is done on the Reducer Node
+* Sorting happens at the reducer on the basis of keys
+* Breadth-first algorithm is implemented to perform Merge-Sort Algorithm in Spark
 ## Input / Output 
 
 ### Input for MergeSort 
