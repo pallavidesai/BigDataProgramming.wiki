@@ -1,6 +1,6 @@
 ## Big Data Programming Module 2 ICP 3
 
-### Submitted by : Pallavi Desai
+### Submitted by :Pallavi Desai
 
 ## Contents 
 
@@ -52,7 +52,11 @@
 
 ### Apply the basic queries related to Joins and aggregate functions
 
+### Joining the columns by state 
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP3/Docs/5.JPG)
+
+### Grouping them by country and then finding the aggregate of age 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP3/Docs/6.JPG)
 
@@ -88,7 +92,11 @@
 
 ### Apply the basic queries related to Joins and aggregate functions
 
+### Joining the columns by state 
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP3/Docs/5o.JPG)
+
+### Grouping them by country and then finding the aggregate of age 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP3/Docs/6o.JPG)
 
