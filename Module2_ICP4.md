@@ -1,4 +1,4 @@
-#  Big Data Programming and Application Module 2 ICP 4
+#  Big Data Programming Module 2 ICP 4
 ### Submitted by: Pallavi Desai
 
 ## Objective 
