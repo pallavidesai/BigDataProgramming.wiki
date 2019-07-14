@@ -24,29 +24,47 @@
 
 ## Approach 
 
+## Part 1 : Using Log File Generator
+
 ### Log file taking in the input from lorium text file and putting them in 30 log files 
+
+* Spark Streaming is done using log file generator
+* This program takes in the input text file and  generates the log files that consists of part of that text file 
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP4/docs/1i.jpeg)
 
 ### Input Text file
 
+* Log file takes in this input text and creates log file
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP4/docs/lo.jpeg) 
 
 ### Streaming program taking in those 30 log files and performing word count
 
+* Taking in the input from those 30 log files streaming performs word count 
+* Using spark functions word count is performed 
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP4/docs/2.jpeg) 
 
-## Part 2
+## Part 2 : Using TCP Socket 
 
 ### Input to the wordcount 
+
+* Using netcat input is sent to the program 
+* It is sent to local port of 15
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP4/docs/nc.jpeg)
 
 ### Word Count Program Listening to port 15 and performing word count 
 
+* It is listening to port number 15
+* It takes in the input and performs wordcount using spark functions 
+
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP4/docs/w.jpeg)
 
 ## Output
+
+## Part 1 : Using Log File Generator
 
 ### Log files created from log program 
 
@@ -56,7 +74,7 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP4/docs/1o.jpeg)
 
-## Part 2
+## Part 2 : Using TCP Socket 
 
 ### Output of word count file using TCP Streaming 
 
