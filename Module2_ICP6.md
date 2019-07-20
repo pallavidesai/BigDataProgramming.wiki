@@ -1,3 +1,14 @@
+# Big Data Programmimg Module 2 ICP 6
+### Submitted by: Pallavi Desai 
+
+## Contents 
+
+* Objective
+* Introduction 
+* Configuration 
+* Approach 
+* Output
+
 ## Objective
 
 * Importing the dataset as a csv file and creating data frames directly on import 
@@ -6,6 +17,22 @@
 * Finding Shortest Paths w.r.t. Landmarks
 * Applying Page Rank algorithm on the dataset
 * Saving graphs generated to a file
+
+## Introduction
+
+* This ICP I am doing the assignment using Graph Frames and GraphX
+* Graph Frames represent graphs: vertices and edges
+* Graph Frames are based  upon Spark DataFrames
+* GraphX is based  upon RDDs
+
+## Configuration
+
+* Downloading first 3 packages in jar from the following link 
+
+[https://spark-packages.org/package/graphframes/graphframes](https://spark-packages.org/package/graphframes/graphframes)
+
+* Add them to Spark directory/jars
+* Refresh sbt
 
 ## Approach 
 
