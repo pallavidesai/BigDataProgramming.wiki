@@ -86,22 +86,23 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/1.JPG)
 
-### Creatinh graph out of the data frame created
+### Creating graph out of the data frame created
+
+
 ### Concatenating chunks into list & converting to DataFrame
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/2.JPG)
 
 ### Removing duplicates Name Columns
 
-![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/3.JPG)
 
-### To create output DataFrame
+
+### Showing some vertices and Showing some edges
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/4.JPG)
 
-### Creating vertices
-### Showing some vertices
-### Showing some edges
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/3.JPG)
+
 ### Showing Vertex in-Degree and Vertex out Degree
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/5.JPG)
