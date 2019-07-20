@@ -86,16 +86,9 @@
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/1.JPG)
 
-### Creating graph out of the data frame created
-
-
-### Concatenating chunks into list & converting to DataFrame
+### Creating graph out of the data frame created and Concatenating chunks into list & converting to DataFrame
 
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/2.JPG)
-
-### Removing duplicates Name Columns
-
-
 
 ### Showing some vertices and Showing some edges
 
@@ -108,3 +101,5 @@
 ![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/5.JPG)
 
 ### Applying the motif findings
+
+![](https://github.com/pallavidesai/BigDataProgramming/blob/master/Module2/ICP5/docs/motif.JPG)
